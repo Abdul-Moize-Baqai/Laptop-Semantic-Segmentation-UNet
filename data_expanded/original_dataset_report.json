@@ -1,0 +1,19 @@
+{
+  "annotated_images": 94,
+  "retained_images": 92,
+  "exact_duplicates": [
+    {
+      "excluded": "raw_images/set3/images (3).jpg",
+      "retained": "raw_images/set2/images (7).jpg"
+    },
+    {
+      "excluded": "raw_images/set3/images (50).jpg",
+      "retained": "raw_images/set1/images (6).jpg"
+    }
+  ],
+  "unlabelled_images": [
+    "raw_images/set2/31ef2ebe-6082-4a6d-b7e0-b48450e96393.png",
+    "raw_images/set2/Comparison-Matrix-1.png",
+    "raw_images/set2/images (12).jpg"
+  ]
+}

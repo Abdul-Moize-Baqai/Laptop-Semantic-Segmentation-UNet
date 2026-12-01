@@ -1,0 +1,18 @@
+{
+  "experiment": "baseline_lr_1e-3",
+  "depth": 2,
+  "learning_rate": 0.001,
+  "parameters": 472193,
+  "best_epoch": 78,
+  "best_val_iou_at_0_5": 0.7948075087496023,
+  "threshold": 0.55,
+  "best_val_iou": 0.7965818555641223,
+  "test_loss": 0.42173139112336294,
+  "test_accuracy": 0.84588623046875,
+  "test_iou": 0.5862351495288816,
+  "test_dice": 0.7391528925619835,
+  "test_precision": 0.6846796352749791,
+  "test_recall": 0.8030431785021405,
+  "test_iou_at_0_5": 0.5846606988160554,
+  "test_dice_at_0_5": 0.7379001691060704
+}

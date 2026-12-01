@@ -1,0 +1,31 @@
+{
+  "epochs": 100,
+  "batch_size": 8,
+  "size": 128,
+  "base": 32,
+  "seed": 42,
+  "device": "cuda",
+  "torch_version": "2.14.0+cu126",
+  "split_sizes": {
+    "train": 96,
+    "validation": 14,
+    "test": 14
+  },
+  "reference_split": "results_highres\\splits.json",
+  "loss": "0.5 BCE + 0.5 soft Dice",
+  "normalization": "GroupNorm",
+  "optimizer": "AdamW",
+  "scheduler": "ReduceLROnPlateau",
+  "patience": 18,
+  "threshold_candidates": [
+    0.25,
+    0.35,
+    0.45,
+    0.5,
+    0.55,
+    0.65,
+    0.75
+  ],
+  "training_augmentation": "horizontal flip, affine rotation/scale/translation, brightness/contrast",
+  "experiment": "all"
+}

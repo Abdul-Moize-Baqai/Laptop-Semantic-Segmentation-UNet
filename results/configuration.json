@@ -1,0 +1,16 @@
+{
+  "epochs": 20,
+  "batch_size": 8,
+  "size": 64,
+  "base": 16,
+  "seed": 42,
+  "device": "cuda",
+  "torch_version": "2.14.0+cu126",
+  "threshold": 0.5,
+  "training_augmentation": "random horizontal flip",
+  "split_sizes": {
+    "train": 64,
+    "validation": 14,
+    "test": 14
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "original_images": 92,
+  "new_annotated_images": 33,
+  "new_unique_images": 32,
+  "retained_images": 124,
+  "exact_duplicates": [
+    {
+      "excluded": "images (16).jpg",
+      "retained": "images/set2_002.jpg"
+    }
+  ],
+  "new_annotation_file": "set4.json"
+}
